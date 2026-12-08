@@ -1,10 +1,7 @@
 - 👋 Hi, I’m @HarshAhir1122
-- 👀 I’m interested in  game development and back end programming
-- 🌱 I’m currently learning unity,c#,asp and java
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 👀 I’m interested in  game development 
+- 🌱 I’m currently learning unity and python programming 
+
 
 <!---
 HarshAhir1122/HarshAhir1122 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
